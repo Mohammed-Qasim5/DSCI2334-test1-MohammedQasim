@@ -2,7 +2,7 @@ import pandas as pd
 import streamlit as st
 import matplotlib.pyplot as plt
 
-st.title("Mohammed Qasim")          # add your name here
+st.title("TechMart Sales Dashboard Mohammed Qasim")          # add your name here
 
 df = pd.read_csv("orders.csv")
 df["revenue"] = df["quantity"] * df["unit_price"]
